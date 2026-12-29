@@ -1,18 +1,21 @@
-## Skill Icons
+# Skill Icons
 
-### Overview
-
-This action allows you to _**add clean, responsive, and theme-aware tech stack icons to your GitHub profile README**_. The icons automatically adapt to the viewer's GitHub theme (light or dark mode), ensuring your profile always looks professional.
-
-### Icons
-
-> <sup>**All of [simpleicons](https://simpleicons.org) catalog in your hands**</sup>
+> Theme-aware tech stack icon grids for GitHub READMEs
 
 <!-- SKILL_ICONS_START icons="javascript,python,typescript,openjdk,dotnet,cplusplus,c,php,swift,kotlin,ruby,go,rust,scala,r,html5,css,sass,tailwindcss,react,angular,vuedotjs,svelte,nextdotjs,nuxt,nodedotjs,express,django,flask,spring,laravel,rubyonrails,postgresql,mysql,mongodb,redis,sqlite,docker,kubernetes,git,github,gitlab,linux,ubuntu,debian,archlinux,vscodium,intellijidea,neovim,vim,webpack,vite,babel,eslint,prettier,npm,yarn,pnpm,bun,deno" -->
 
 ![][SKILL_ICONS_0]
 
 <!-- SKILL_ICONS_END -->
+
+### Overview
+
+**Skill Icons** is an automated GitHub Action that generates clean, modern, and theme-aware tech stack icon grids directly in your repository.
+
+- **Theme-Adaptive**: Automatically switches colors and contrast to match the viewer's GitHub theme (light or dark mode).
+- **Self-Hosted & Reliable**: Commits optimized, vectorized SVGs directly to your repo. No external server downtime, tracking, or rate limits.
+- **Simple Icons Catalog**: Access to 3,000+ official brand icons out of the box.
+- **Fully Configurable**: Easily tweak icon sizes, row layouts, output paths, and custom commit messages.
 
 ## Usage
 
@@ -43,10 +46,10 @@ permissions:
 
 ### README
 
-Copy and paste the markdown snippet below into your `README.md` file. _**Replace the technology names with your preferred stack**_.
+Copy and paste the markdown snippet below into your `README.md` file. **Replace the technology names with your preferred stack**.
 
 > [!IMPORTANT]
-> **<sup>All technology names must match official [simpleicons](https://simpleicons.org/) slugs</sup>**
+> **All technology names must match official [simpleicons](https://simpleicons.org/) slugs**
 
 ```md
 ### 🛠️ Tech Stack
